@@ -1,0 +1,32 @@
+{
+    "description": "Small test case (5x6 grid) for supply chain optimization",
+    "n_rows": 5,
+    "n_cols": 6,
+    "terrain": [
+        ["C", "G", "F", "M", "D", "G"],
+        ["G", "M", "C", "F", "G", "C"],
+        ["F", "C", "G", "D", "M", "F"],
+        ["M", "F", "D", "G", "C", "G"],
+        ["D", "G", "M", "F", "G", "M"]
+    ],
+    "ports": [
+        {"row": 0, "supply": 100},
+        {"row": 2, "supply": 150},
+        {"row": 4, "supply": 120}
+    ],
+    "stores": [
+        {"row": 1, "demand": 80},
+        {"row": 2, "demand": 100},
+        {"row": 3, "demand": 120},
+        {"row": 4, "demand": 70}
+    ],
+    "costs": {
+        "path_costs": [20, 60, 40, 50, 90, 110],
+        "inventory_costs": [1200, 600, 1000, 700, 500, 300],
+        "shortage_penalty": 10000
+    },
+    "inventory_capacity": 200,
+    "min_inventories": 2,
+    "max_inventories": 5,
+    "min_distance": 3
+}

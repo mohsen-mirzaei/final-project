@@ -1,0 +1,38 @@
+{
+    "description": "Medium test case (8x10 grid) for supply chain optimization",
+    "n_rows": 8,
+    "n_cols": 10,
+    "terrain": [
+        ["C", "G", "F", "M", "D", "G", "C", "F", "M", "G"],
+        ["G", "M", "C", "F", "G", "C", "D", "G", "F", "C"],
+        ["F", "C", "G", "D", "M", "F", "G", "M", "C", "D"],
+        ["M", "F", "D", "G", "C", "G", "F", "D", "G", "F"],
+        ["D", "G", "M", "F", "G", "M", "C", "G", "D", "M"],
+        ["G", "D", "C", "M", "D", "F", "G", "C", "F", "G"],
+        ["F", "M", "G", "C", "F", "G", "D", "M", "G", "C"],
+        ["C", "G", "F", "D", "G", "M", "F", "G", "C", "F"]
+    ],
+    "ports": [
+        {"row": 0, "supply": 200},
+        {"row": 2, "supply": 250},
+        {"row": 4, "supply": 180},
+        {"row": 6, "supply": 220}
+    ],
+    "stores": [
+        {"row": 0, "demand": 100},
+        {"row": 1, "demand": 150},
+        {"row": 3, "demand": 120},
+        {"row": 4, "demand": 180},
+        {"row": 5, "demand": 130},
+        {"row": 7, "demand": 170}
+    ],
+    "costs": {
+        "path_costs": [20, 60, 40, 50, 90, 110],
+        "inventory_costs": [1200, 600, 1000, 700, 500, 300],
+        "shortage_penalty": 15000
+    },
+    "inventory_capacity": 400,
+    "min_inventories": 3,
+    "max_inventories": 8,
+    "min_distance": 3
+}
